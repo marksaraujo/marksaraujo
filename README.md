@@ -53,9 +53,6 @@ Automatizo processos e integro sistemas para **eliminar trabalho manual**, e uso
 
 ## 📊 Atividade no GitHub
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=marksaraujo&theme=github-dark-blue&locale=pt_BR" alt="Sequência de contribuições">
-</p>
 
 <p align="center">
   <img src="https://ghchart.rshah.org/0A66C2/marksaraujo" alt="Contribuições no GitHub" width="100%">
