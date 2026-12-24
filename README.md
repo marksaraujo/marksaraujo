@@ -2,29 +2,45 @@
 
 # Olá, eu sou o Marcos Araújo! 👋
 
-### Assistente de Dados • Python • SQL • Automação
-
-**Explorando dados, descobrindo caminhos.**
+<img src="assets/texto-animado.svg" alt="Automação de processos, integração de sistemas, análise de dados e tomada de decisão" /><br />
 
 <a href="https://www.linkedin.com/in/marcosaraujoj/"><img src="assets/linkedin.svg" alt="LinkedIn" width="112" height="32" /></a>
+<a href="mailto:marcosvinicius.araujoj@gmail.com"><img src="assets/gmail.svg" alt="Gmail" width="112" height="32" /></a>
 
 </div>
 
+## 🚀 Sobre mim
 
-### Sobre mim
+Sou Assistente de Dados, formado em Gestão da Tecnologia da Informação pela Universidade Cruzeiro do Sul.
 
-Sou Assistente de Dados na Construtora Metrocasa e estudante de Gestão da Tecnologia da Informação na Universidade Cruzeiro do Sul. Estou construindo minha trajetória em Análise de Dados, conectando minha formação ao aprendizado na prática.
+Automatizo processos e integro sistemas para **eliminar trabalho manual**, e uso a análise de dados para apoiar a **tomada de decisão**.
 
-Utilizo Python, SQL, Excel e Google Apps Script e sigo aprofundando meus conhecimentos em análise de dados e automação.
+- ⚙️ **Automação:** tarefas repetitivas passam a rodar automaticamente
+- 🔗 **Integração:** sistemas trocando informações entre si
+- 📈 **Dados:** análises que dão base para decisões mais rápidas e seguras
 
-Tenho interesse em explorar dados, automatizar tarefas e transformar informações em análises que ajudem a compreender problemas e apoiar decisões.
+## 🛠️ Tecnologias e ferramentas
 
-Por aqui, compartilho meus aprendizados e minha evolução nessa jornada.
+<p align="left">
+  <img src="assets/icons/py.svg" width="48" height="48" alt="Python" title="Python" />
+  <img src="assets/icons/sql.svg" width="48" height="48" alt="SQL" title="SQL" />
+  <img src="assets/icons/excel.svg" width="48" height="48" alt="Excel" title="Excel" />
+  <img src="assets/icons/sheets.svg" width="48" height="48" alt="Google Sheets" title="Google Sheets" />
+  <img src="assets/icons/powerbi.svg" width="48" height="48" alt="Power BI" title="Power BI" />
+  <img src="assets/icons/appsscript.svg" width="48" height="48" alt="Google Apps Script" title="Google Apps Script" />
+  <img src="assets/icons/powershell.svg" width="48" height="48" alt="PowerShell" title="PowerShell" />
+</p>
 
-### Tecnologias e ferramentas
+<p align="left">
+  <img src="assets/icons/n8n.svg" width="48" height="48" alt="n8n" title="n8n" />
+  <img src="assets/icons/claude.svg" width="48" height="48" alt="Claude / IA" title="Claude / IA" />
+  <img src="assets/icons/git.svg" width="48" height="48" alt="Git" title="Git" />
+  <img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" title="GitHub" />
+  <img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase" title="Supabase" />
+  <img src="assets/icons/figma.svg" width="48" height="48" alt="Figma" title="Figma" />
+</p>
 
-<p align="left"><img src="assets/tecnologias-nomes.svg" alt="Python, SQL, Excel e Google Apps Script" width="408" height="96" /></p>
-
+<p align="left"><sub>pandas · openpyxl · Playwright · SharePoint · unittest · pytest</sub></p>
 
 ---
 
