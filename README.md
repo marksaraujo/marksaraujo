@@ -55,7 +55,7 @@ Automatizo processos e integro sistemas para **eliminar trabalho manual**, e uso
 
 
 <p align="center">
-  <img src="assets/contribuicoes.svg" alt="Contribuições no GitHub" width="100%">
+  <img src="assets/cobrinha.svg" alt="Cobrinha percorrendo minhas contribuições" width="100%">
 </p>
 
 
