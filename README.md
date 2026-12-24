@@ -58,7 +58,6 @@ Automatizo processos e integro sistemas para **eliminar trabalho manual**, e uso
   <img src="assets/contribuicoes.svg" alt="Contribuições no GitHub" width="100%">
 </p>
 
-<p align="center">📍 São Paulo, SP</p>
 
 
 
